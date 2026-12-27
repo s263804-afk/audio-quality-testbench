@@ -1,0 +1,2266 @@
+{
+  "profile": "08b7c36dd26017858af90b96b54ea2cf3d07f4569fbafa8b8ccae73fc09b481e",
+  "files": 100,
+  "valid": 100,
+  "truth_events": 101,
+  "matched": 101,
+  "false_events": 0,
+  "missed_events": 0,
+  "max_endpoint_error_frames": 0,
+  "gain_error_db_p05_p50_p95": [
+    -3.841303038178978e-05,
+    2.3195862710601034e-06,
+    3.523526565134826e-05
+  ],
+  "cases": [
+    {
+      "seed": 8300,
+      "truth": [
+        [
+          97440,
+          103008
+        ],
+        [
+          143952,
+          146688
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 97440,
+          "end_frame": 103008,
+          "start_s": 2.03,
+          "end_s": 2.146,
+          "duration_ms": 116.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 143952,
+          "end_frame": 146688,
+          "start_s": 2.999,
+          "end_s": 3.056,
+          "duration_ms": 57.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.255326201733605e-05
+    },
+    {
+      "seed": 8301,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -2.1177584190290588e-05
+    },
+    {
+      "seed": 8302,
+      "truth": [
+        [
+          112848,
+          114384
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 112848,
+          "end_frame": 114384,
+          "start_s": 2.351,
+          "end_s": 2.383,
+          "duration_ms": 32.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -3.3923855450201934e-05
+    },
+    {
+      "seed": 8303,
+      "truth": [
+        [
+          99552,
+          103824
+        ],
+        [
+          133200,
+          138048
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 99552,
+          "end_frame": 103824,
+          "start_s": 2.074,
+          "end_s": 2.163,
+          "duration_ms": 89.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 133200,
+          "end_frame": 138048,
+          "start_s": 2.775,
+          "end_s": 2.876,
+          "duration_ms": 101.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.638701736883519e-05
+    },
+    {
+      "seed": 8304,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.283900439019714e-05
+    },
+    {
+      "seed": 8305,
+      "truth": [
+        [
+          103584,
+          106992
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 103584,
+          "end_frame": 106992,
+          "start_s": 2.158,
+          "end_s": 2.229,
+          "duration_ms": 71.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.8722388898995135e-05
+    },
+    {
+      "seed": 8306,
+      "truth": [
+        [
+          119088,
+          123984
+        ],
+        [
+          149616,
+          155328
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 119088,
+          "end_frame": 123984,
+          "start_s": 2.481,
+          "end_s": 2.583,
+          "duration_ms": 102.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 149616,
+          "end_frame": 155328,
+          "start_s": 3.117,
+          "end_s": 3.236,
+          "duration_ms": 119.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.4026777898745735e-05
+    },
+    {
+      "seed": 8307,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.831295402654476e-05
+    },
+    {
+      "seed": 8308,
+      "truth": [
+        [
+          92016,
+          95424
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 92016,
+          "end_frame": 95424,
+          "start_s": 1.917,
+          "end_s": 1.988,
+          "duration_ms": 71.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.7775184977475433e-05
+    },
+    {
+      "seed": 8309,
+      "truth": [
+        [
+          101184,
+          104304
+        ],
+        [
+          143760,
+          146256
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 101184,
+          "end_frame": 104304,
+          "start_s": 2.108,
+          "end_s": 2.173,
+          "duration_ms": 65.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 143760,
+          "end_frame": 146256,
+          "start_s": 2.995,
+          "end_s": 3.047,
+          "duration_ms": 52.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -5.112461967216042e-06
+    },
+    {
+      "seed": 8310,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -9.080466961242095e-06
+    },
+    {
+      "seed": 8311,
+      "truth": [
+        [
+          103392,
+          106560
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 103392,
+          "end_frame": 106560,
+          "start_s": 2.154,
+          "end_s": 2.22,
+          "duration_ms": 66.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 5.2782334534429154e-05
+    },
+    {
+      "seed": 8312,
+      "truth": [
+        [
+          115968,
+          118032
+        ],
+        [
+          133248,
+          134928
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 115968,
+          "end_frame": 118032,
+          "start_s": 2.416,
+          "end_s": 2.459,
+          "duration_ms": 43.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 133248,
+          "end_frame": 134928,
+          "start_s": 2.776,
+          "end_s": 2.811,
+          "duration_ms": 35.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -5.8053680872305335e-05
+    },
+    {
+      "seed": 8313,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -2.226415041195473e-05
+    },
+    {
+      "seed": 8314,
+      "truth": [
+        [
+          107664,
+          110496
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 107664,
+          "end_frame": 110496,
+          "start_s": 2.243,
+          "end_s": 2.302,
+          "duration_ms": 59.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.2035933176571256e-05
+    },
+    {
+      "seed": 8315,
+      "truth": [
+        [
+          113760,
+          115872
+        ],
+        [
+          142320,
+          143616
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 113760,
+          "end_frame": 115872,
+          "start_s": 2.37,
+          "end_s": 2.414,
+          "duration_ms": 44.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 142320,
+          "end_frame": 143616,
+          "start_s": 2.965,
+          "end_s": 2.992,
+          "duration_ms": 27.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.199809749419245e-05
+    },
+    {
+      "seed": 8316,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 2.9219454760087693e-05
+    },
+    {
+      "seed": 8317,
+      "truth": [
+        [
+          109776,
+          111840
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 109776,
+          "end_frame": 111840,
+          "start_s": 2.287,
+          "end_s": 2.33,
+          "duration_ms": 43.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -4.150625498322569e-05
+    },
+    {
+      "seed": 8318,
+      "truth": [
+        [
+          97632,
+          98784
+        ],
+        [
+          133200,
+          135648
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 97632,
+          "end_frame": 98784,
+          "start_s": 2.034,
+          "end_s": 2.058,
+          "duration_ms": 24.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 133200,
+          "end_frame": 135648,
+          "start_s": 2.775,
+          "end_s": 2.826,
+          "duration_ms": 51.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -2.142513266381596e-05
+    },
+    {
+      "seed": 8319,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.3832566017057957e-06
+    },
+    {
+      "seed": 8320,
+      "truth": [
+        [
+          91344,
+          94608
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 91344,
+          "end_frame": 94608,
+          "start_s": 1.903,
+          "end_s": 1.971,
+          "duration_ms": 68.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.7564251184043478e-05
+    },
+    {
+      "seed": 8321,
+      "truth": [
+        [
+          96480,
+          98016
+        ],
+        [
+          141408,
+          147024
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 96480,
+          "end_frame": 98016,
+          "start_s": 2.01,
+          "end_s": 2.042,
+          "duration_ms": 32.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 141408,
+          "end_frame": 147024,
+          "start_s": 2.946,
+          "end_s": 3.063,
+          "duration_ms": 117.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -6.1893935958401425e-06
+    },
+    {
+      "seed": 8322,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.103112724765154e-05
+    },
+    {
+      "seed": 8323,
+      "truth": [
+        [
+          106080,
+          108816
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 106080,
+          "end_frame": 108816,
+          "start_s": 2.21,
+          "end_s": 2.267,
+          "duration_ms": 57.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.6062005672251578e-05
+    },
+    {
+      "seed": 8324,
+      "truth": [
+        [
+          117888,
+          121152
+        ],
+        [
+          145680,
+          150240
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 117888,
+          "end_frame": 121152,
+          "start_s": 2.456,
+          "end_s": 2.524,
+          "duration_ms": 68.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 145680,
+          "end_frame": 150240,
+          "start_s": 3.035,
+          "end_s": 3.13,
+          "duration_ms": 95.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.2367625134013238e-05
+    },
+    {
+      "seed": 8325,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -4.9470552174746274e-05
+    },
+    {
+      "seed": 8326,
+      "truth": [
+        [
+          91488,
+          94368
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 91488,
+          "end_frame": 94368,
+          "start_s": 1.906,
+          "end_s": 1.966,
+          "duration_ms": 60.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.507300926131052e-05
+    },
+    {
+      "seed": 8327,
+      "truth": [
+        [
+          112320,
+          115872
+        ],
+        [
+          135648,
+          139296
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 112320,
+          "end_frame": 115872,
+          "start_s": 2.34,
+          "end_s": 2.414,
+          "duration_ms": 74.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 135648,
+          "end_frame": 139296,
+          "start_s": 2.826,
+          "end_s": 2.902,
+          "duration_ms": 76.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -7.021619831348858e-06
+    },
+    {
+      "seed": 8328,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 2.5435210320168267e-05
+    },
+    {
+      "seed": 8329,
+      "truth": [
+        [
+          103632,
+          105360
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 103632,
+          "end_frame": 105360,
+          "start_s": 2.159,
+          "end_s": 2.195,
+          "duration_ms": 36.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.228014032519155e-05
+    },
+    {
+      "seed": 8330,
+      "truth": [
+        [
+          112752,
+          114768
+        ],
+        [
+          158304,
+          162384
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 112752,
+          "end_frame": 114768,
+          "start_s": 2.349,
+          "end_s": 2.391,
+          "duration_ms": 42.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 158304,
+          "end_frame": 162384,
+          "start_s": 3.298,
+          "end_s": 3.383,
+          "duration_ms": 85.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -2.462001125191904e-05
+    },
+    {
+      "seed": 8331,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.75053679010162e-05
+    },
+    {
+      "seed": 8332,
+      "truth": [
+        [
+          118848,
+          121680
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 118848,
+          "end_frame": 121680,
+          "start_s": 2.476,
+          "end_s": 2.535,
+          "duration_ms": 59.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -2.7732876512587268e-05
+    },
+    {
+      "seed": 8333,
+      "truth": [
+        [
+          105216,
+          108576
+        ],
+        [
+          151152,
+          156672
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 105216,
+          "end_frame": 108576,
+          "start_s": 2.192,
+          "end_s": 2.262,
+          "duration_ms": 70.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 151152,
+          "end_frame": 156672,
+          "start_s": 3.149,
+          "end_s": 3.264,
+          "duration_ms": 115.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.731079753504062e-05
+    },
+    {
+      "seed": 8334,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -4.685503452783735e-06
+    },
+    {
+      "seed": 8335,
+      "truth": [
+        [
+          108432,
+          113904
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 108432,
+          "end_frame": 113904,
+          "start_s": 2.259,
+          "end_s": 2.373,
+          "duration_ms": 114.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -3.0698543519669386e-05
+    },
+    {
+      "seed": 8336,
+      "truth": [
+        [
+          98928,
+          101904
+        ],
+        [
+          130608,
+          135888
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 98928,
+          "end_frame": 101904,
+          "start_s": 2.061,
+          "end_s": 2.123,
+          "duration_ms": 62.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 130608,
+          "end_frame": 135888,
+          "start_s": 2.721,
+          "end_s": 2.831,
+          "duration_ms": 110.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.3999353755345112e-05
+    },
+    {
+      "seed": 8337,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -2.1664431182066846e-06
+    },
+    {
+      "seed": 8338,
+      "truth": [
+        [
+          113136,
+          114144
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 113136,
+          "end_frame": 114144,
+          "start_s": 2.357,
+          "end_s": 2.378,
+          "duration_ms": 21.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -3.907893179189159e-05
+    },
+    {
+      "seed": 8339,
+      "truth": [
+        [
+          112656,
+          115680
+        ],
+        [
+          153936,
+          158784
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 112656,
+          "end_frame": 115680,
+          "start_s": 2.347,
+          "end_s": 2.41,
+          "duration_ms": 63.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 153936,
+          "end_frame": 158784,
+          "start_s": 3.207,
+          "end_s": 3.308,
+          "duration_ms": 101.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.368831921373271e-05
+    },
+    {
+      "seed": 8340,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -5.377878489873367e-05
+    },
+    {
+      "seed": 8341,
+      "truth": [
+        [
+          95376,
+          97632
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 95376,
+          "end_frame": 97632,
+          "start_s": 1.987,
+          "end_s": 2.034,
+          "duration_ms": 47.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.5761264067790677e-06
+    },
+    {
+      "seed": 8342,
+      "truth": [
+        [
+          98256,
+          100272
+        ],
+        [
+          138624,
+          141264
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 98256,
+          "end_frame": 100272,
+          "start_s": 2.047,
+          "end_s": 2.089,
+          "duration_ms": 42.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 138624,
+          "end_frame": 141264,
+          "start_s": 2.888,
+          "end_s": 2.943,
+          "duration_ms": 55.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.255915940414411e-06
+    },
+    {
+      "seed": 8343,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 3.780030118782918e-05
+    },
+    {
+      "seed": 8344,
+      "truth": [
+        [
+          104880,
+          107184
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 104880,
+          "end_frame": 107184,
+          "start_s": 2.185,
+          "end_s": 2.233,
+          "duration_ms": 48.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -4.1312547729432936e-06
+    },
+    {
+      "seed": 8345,
+      "truth": [
+        [
+          114960,
+          116880
+        ],
+        [
+          133008,
+          134256
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 114960,
+          "end_frame": 116880,
+          "start_s": 2.395,
+          "end_s": 2.435,
+          "duration_ms": 40.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 133008,
+          "end_frame": 134256,
+          "start_s": 2.771,
+          "end_s": 2.797,
+          "duration_ms": 26.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.2718941858568265e-05
+    },
+    {
+      "seed": 8346,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -1.4492690098677485e-05
+    },
+    {
+      "seed": 8347,
+      "truth": [
+        [
+          97536,
+          100944
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 97536,
+          "end_frame": 100944,
+          "start_s": 2.032,
+          "end_s": 2.103,
+          "duration_ms": 71.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.115805649793856e-05
+    },
+    {
+      "seed": 8348,
+      "truth": [
+        [
+          98976,
+          101616
+        ],
+        [
+          152544,
+          156864
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 98976,
+          "end_frame": 101616,
+          "start_s": 2.062,
+          "end_s": 2.117,
+          "duration_ms": 55.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 152544,
+          "end_frame": 156864,
+          "start_s": 3.178,
+          "end_s": 3.268,
+          "duration_ms": 90.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -4.588778563574536e-06
+    },
+    {
+      "seed": 8349,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 3.414843002635948e-05
+    },
+    {
+      "seed": 8350,
+      "truth": [
+        [
+          98400,
+          99408
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 98400,
+          "end_frame": 99408,
+          "start_s": 2.05,
+          "end_s": 2.071,
+          "duration_ms": 21.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 6.113485432557297e-06
+    },
+    {
+      "seed": 8351,
+      "truth": [
+        [
+          95424,
+          98784
+        ],
+        [
+          147648,
+          151344
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 95424,
+          "end_frame": 98784,
+          "start_s": 1.988,
+          "end_s": 2.058,
+          "duration_ms": 70.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 147648,
+          "end_frame": 151344,
+          "start_s": 3.076,
+          "end_s": 3.153,
+          "duration_ms": 77.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.772971568987259e-05
+    },
+    {
+      "seed": 8352,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 3.32100373245936e-06
+    },
+    {
+      "seed": 8353,
+      "truth": [
+        [
+          96096,
+          98112
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 96096,
+          "end_frame": 98112,
+          "start_s": 2.002,
+          "end_s": 2.044,
+          "duration_ms": 42.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.69288908842824e-05
+    },
+    {
+      "seed": 8354,
+      "truth": [
+        [
+          115584,
+          119136
+        ],
+        [
+          154224,
+          155184
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 115584,
+          "end_frame": 119136,
+          "start_s": 2.408,
+          "end_s": 2.482,
+          "duration_ms": 74.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 154224,
+          "end_frame": 155184,
+          "start_s": 3.213,
+          "end_s": 3.233,
+          "duration_ms": 20.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.0078300320580666e-05
+    },
+    {
+      "seed": 8355,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.7744584807632968e-05
+    },
+    {
+      "seed": 8356,
+      "truth": [
+        [
+          119376,
+          121056
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 119376,
+          "end_frame": 121056,
+          "start_s": 2.487,
+          "end_s": 2.522,
+          "duration_ms": 35.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.4089203939415818e-05
+    },
+    {
+      "seed": 8357,
+      "truth": [
+        [
+          91872,
+          97536
+        ],
+        [
+          140256,
+          144960
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 91872,
+          "end_frame": 97536,
+          "start_s": 1.914,
+          "end_s": 2.032,
+          "duration_ms": 118.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 140256,
+          "end_frame": 144960,
+          "start_s": 2.922,
+          "end_s": 3.02,
+          "duration_ms": 98.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -4.539524036673015e-07
+    },
+    {
+      "seed": 8358,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.3104195487834147e-05
+    },
+    {
+      "seed": 8359,
+      "truth": [
+        [
+          103104,
+          106464
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 103104,
+          "end_frame": 106464,
+          "start_s": 2.148,
+          "end_s": 2.218,
+          "duration_ms": 70.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -3.460065803306822e-05
+    },
+    {
+      "seed": 8360,
+      "truth": [
+        [
+          92736,
+          97296
+        ],
+        [
+          155280,
+          156576
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 92736,
+          "end_frame": 97296,
+          "start_s": 1.932,
+          "end_s": 2.027,
+          "duration_ms": 95.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 155280,
+          "end_frame": 156576,
+          "start_s": 3.235,
+          "end_s": 3.262,
+          "duration_ms": 27.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.1051929016403506e-06
+    },
+    {
+      "seed": 8361,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 2.1729750571575224e-05
+    },
+    {
+      "seed": 8362,
+      "truth": [
+        [
+          94896,
+          100032
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 94896,
+          "end_frame": 100032,
+          "start_s": 1.977,
+          "end_s": 2.084,
+          "duration_ms": 107.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.1006264647627688e-05
+    },
+    {
+      "seed": 8363,
+      "truth": [
+        [
+          117744,
+          123312
+        ],
+        [
+          138192,
+          142032
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 117744,
+          "end_frame": 123312,
+          "start_s": 2.453,
+          "end_s": 2.569,
+          "duration_ms": 116.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 138192,
+          "end_frame": 142032,
+          "start_s": 2.879,
+          "end_s": 2.959,
+          "duration_ms": 80.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -3.423899022902965e-05
+    },
+    {
+      "seed": 8364,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -3.8377982939152844e-05
+    },
+    {
+      "seed": 8365,
+      "truth": [
+        [
+          99840,
+          105264
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 99840,
+          "end_frame": 105264,
+          "start_s": 2.08,
+          "end_s": 2.193,
+          "duration_ms": 113.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -8.310013149437356e-06
+    },
+    {
+      "seed": 8366,
+      "truth": [
+        [
+          101856,
+          104928
+        ],
+        [
+          155136,
+          160512
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 101856,
+          "end_frame": 104928,
+          "start_s": 2.122,
+          "end_s": 2.186,
+          "duration_ms": 64.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 155136,
+          "end_frame": 160512,
+          "start_s": 3.232,
+          "end_s": 3.344,
+          "duration_ms": 112.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.2467028725797755e-05
+    },
+    {
+      "seed": 8367,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -2.6069809679785116e-05
+    },
+    {
+      "seed": 8368,
+      "truth": [
+        [
+          105744,
+          108480
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 105744,
+          "end_frame": 108480,
+          "start_s": 2.203,
+          "end_s": 2.26,
+          "duration_ms": 57.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.1728267914179469e-05
+    },
+    {
+      "seed": 8369,
+      "truth": [
+        [
+          106272,
+          111504
+        ],
+        [
+          133152,
+          134448
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 106272,
+          "end_frame": 111504,
+          "start_s": 2.214,
+          "end_s": 2.323,
+          "duration_ms": 109.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 133152,
+          "end_frame": 134448,
+          "start_s": 2.774,
+          "end_s": 2.801,
+          "duration_ms": 27.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.996015972638432e-05
+    },
+    {
+      "seed": 8370,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 5.0177297015174815e-06
+    },
+    {
+      "seed": 8371,
+      "truth": [
+        [
+          111312,
+          115584
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 111312,
+          "end_frame": 115584,
+          "start_s": 2.319,
+          "end_s": 2.408,
+          "duration_ms": 89.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -2.2444712819758017e-05
+    },
+    {
+      "seed": 8372,
+      "truth": [
+        [
+          119712,
+          124704
+        ],
+        [
+          141264,
+          144912
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 119712,
+          "end_frame": 124704,
+          "start_s": 2.494,
+          "end_s": 2.598,
+          "duration_ms": 104.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 141264,
+          "end_frame": 144912,
+          "start_s": 2.943,
+          "end_s": 3.019,
+          "duration_ms": 76.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.098660690703525e-05
+    },
+    {
+      "seed": 8373,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -1.1949882423589742e-05
+    },
+    {
+      "seed": 8374,
+      "truth": [
+        [
+          104880,
+          106224
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 104880,
+          "end_frame": 106224,
+          "start_s": 2.185,
+          "end_s": 2.213,
+          "duration_ms": 28.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 1.8208814928755146e-05
+    },
+    {
+      "seed": 8375,
+      "truth": [
+        [
+          96528,
+          100272
+        ],
+        [
+          146976,
+          149088
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 96528,
+          "end_frame": 100272,
+          "start_s": 2.011,
+          "end_s": 2.089,
+          "duration_ms": 78.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 146976,
+          "end_frame": 149088,
+          "start_s": 3.062,
+          "end_s": 3.106,
+          "duration_ms": 44.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.4004193014893751e-05
+    },
+    {
+      "seed": 8376,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.8859931003145647e-05
+    },
+    {
+      "seed": 8377,
+      "truth": [
+        [
+          94752,
+          97248
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 94752,
+          "end_frame": 97248,
+          "start_s": 1.974,
+          "end_s": 2.026,
+          "duration_ms": 52.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.899310579351777e-05
+    },
+    {
+      "seed": 8378,
+      "truth": [
+        [
+          111840,
+          117408
+        ],
+        [
+          142560,
+          144576
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 111840,
+          "end_frame": 117408,
+          "start_s": 2.33,
+          "end_s": 2.446,
+          "duration_ms": 116.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 142560,
+          "end_frame": 144576,
+          "start_s": 2.97,
+          "end_s": 3.012,
+          "duration_ms": 42.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.070118058195014e-05
+    },
+    {
+      "seed": 8379,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -5.1643557957836705e-06
+    },
+    {
+      "seed": 8380,
+      "truth": [
+        [
+          109776,
+          111600
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 109776,
+          "end_frame": 111600,
+          "start_s": 2.287,
+          "end_s": 2.325,
+          "duration_ms": 38.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -6.306631784247507e-06
+    },
+    {
+      "seed": 8381,
+      "truth": [
+        [
+          113424,
+          118176
+        ],
+        [
+          151824,
+          156144
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 113424,
+          "end_frame": 118176,
+          "start_s": 2.363,
+          "end_s": 2.462,
+          "duration_ms": 99.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 151824,
+          "end_frame": 156144,
+          "start_s": 3.163,
+          "end_s": 3.253,
+          "duration_ms": 90.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 8.007010735822107e-05
+    },
+    {
+      "seed": 8382,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 1.927842593137108e-05
+    },
+    {
+      "seed": 8383,
+      "truth": [
+        [
+          108096,
+          112800
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 108096,
+          "end_frame": 112800,
+          "start_s": 2.252,
+          "end_s": 2.35,
+          "duration_ms": 98.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 2.5187334357967828e-05
+    },
+    {
+      "seed": 8384,
+      "truth": [
+        [
+          93360,
+          97152
+        ],
+        [
+          143136,
+          148560
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 93360,
+          "end_frame": 97152,
+          "start_s": 1.945,
+          "end_s": 2.024,
+          "duration_ms": 79.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 143136,
+          "end_frame": 148560,
+          "start_s": 2.982,
+          "end_s": 3.095,
+          "duration_ms": 113.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -1.0804183770973808e-05
+    },
+    {
+      "seed": 8385,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -4.053900966249913e-06
+    },
+    {
+      "seed": 8386,
+      "truth": [
+        [
+          91632,
+          93792
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 91632,
+          "end_frame": 93792,
+          "start_s": 1.909,
+          "end_s": 1.954,
+          "duration_ms": 45.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 4.4597208949337386e-05
+    },
+    {
+      "seed": 8387,
+      "truth": [
+        [
+          95328,
+          97728
+        ],
+        [
+          150096,
+          154752
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 95328,
+          "end_frame": 97728,
+          "start_s": 1.986,
+          "end_s": 2.036,
+          "duration_ms": 50.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 150096,
+          "end_frame": 154752,
+          "start_s": 3.127,
+          "end_s": 3.224,
+          "duration_ms": 97.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -8.49044825379508e-06
+    },
+    {
+      "seed": 8388,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 2.1807765533399248e-05
+    },
+    {
+      "seed": 8389,
+      "truth": [
+        [
+          108240,
+          112560
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 108240,
+          "end_frame": 112560,
+          "start_s": 2.255,
+          "end_s": 2.345,
+          "duration_ms": 90.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.510026378100717e-05
+    },
+    {
+      "seed": 8390,
+      "truth": [
+        [
+          118848,
+          119952
+        ],
+        [
+          146112,
+          150912
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 118848,
+          "end_frame": 119952,
+          "start_s": 2.476,
+          "end_s": 2.499,
+          "duration_ms": 23.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 146112,
+          "end_frame": 150912,
+          "start_s": 3.044,
+          "end_s": 3.144,
+          "duration_ms": 100.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 5.2785938447375e-05
+    },
+    {
+      "seed": 8391,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -2.6888958452708778e-05
+    },
+    {
+      "seed": 8392,
+      "truth": [
+        [
+          104544,
+          107616
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 104544,
+          "end_frame": 107616,
+          "start_s": 2.178,
+          "end_s": 2.242,
+          "duration_ms": 64.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -3.1410327739234134e-05
+    },
+    {
+      "seed": 8393,
+      "truth": [
+        [
+          112416,
+          117600
+        ],
+        [
+          151008,
+          154416
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 112416,
+          "end_frame": 117600,
+          "start_s": 2.342,
+          "end_s": 2.45,
+          "duration_ms": 108.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 151008,
+          "end_frame": 154416,
+          "start_s": 3.146,
+          "end_s": 3.217,
+          "duration_ms": 71.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 9.390449529078637e-06
+    },
+    {
+      "seed": 8394,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": -2.573282081064221e-05
+    },
+    {
+      "seed": 8395,
+      "truth": [
+        [
+          92160,
+          95904
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 92160,
+          "end_frame": 95904,
+          "start_s": 1.92,
+          "end_s": 1.998,
+          "duration_ms": 78.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 3.2784317994333234e-05
+    },
+    {
+      "seed": 8396,
+      "truth": [
+        [
+          107184,
+          109296
+        ],
+        [
+          157824,
+          159024
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 107184,
+          "end_frame": 109296,
+          "start_s": 2.233,
+          "end_s": 2.277,
+          "duration_ms": 44.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 157824,
+          "end_frame": 159024,
+          "start_s": 3.288,
+          "end_s": 3.313,
+          "duration_ms": 25.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 8.828247319625504e-06
+    },
+    {
+      "seed": 8397,
+      "truth": [],
+      "observed": [],
+      "gain_error_db": 5.05692942054381e-06
+    },
+    {
+      "seed": 8398,
+      "truth": [
+        [
+          115008,
+          118464
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 115008,
+          "end_frame": 118464,
+          "start_s": 2.396,
+          "end_s": 2.468,
+          "duration_ms": 72.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": -7.1906912215702334e-06
+    },
+    {
+      "seed": 8399,
+      "truth": [
+        [
+          101904,
+          103056
+        ],
+        [
+          136176,
+          138240
+        ]
+      ],
+      "observed": [
+        {
+          "start_frame": 101904,
+          "end_frame": 103056,
+          "start_s": 2.123,
+          "end_s": 2.147,
+          "duration_ms": 24.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        },
+        {
+          "start_frame": 136176,
+          "end_frame": 138240,
+          "start_s": 2.837,
+          "end_s": 2.88,
+          "duration_ms": 43.0,
+          "kind": "unexpected silence",
+          "confidence": "energy threshold",
+          "deepest_drop_db": null,
+          "depth_status": "ZERO_ENERGY"
+        }
+      ],
+      "gain_error_db": 4.832707083846088e-06
+    }
+  ]
+}

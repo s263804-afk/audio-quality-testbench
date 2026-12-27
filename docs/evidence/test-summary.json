@@ -1,0 +1,146 @@
+{
+  "date_on_test_system": "2026-12-27",
+  "scope": "local offline tests",
+  "matrix": {
+    "WIN": {
+      "demo_id": "20261227T002011693593Z_475b656b",
+      "pytest": {
+        "passed": 62,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "pytest.xml",
+        "sha256": "b5fae736b69deed6e7b6860a4db65ae57d56f44f81eaf4d05123bcda6401a86b"
+      },
+      "renderer": {
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "renderer.trx",
+        "sha256": "a25d14bd6e8d39af8c05f659e09b9888ec59e5aa4ef6bf3aff2cc064df41ea87"
+      },
+      "regressed": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "errors": 0,
+        "report": "regressed.xml",
+        "sha256": "b4b3ac75b42ac2df8b34c61d8ac314128ac81fc41bef21cd5c070482d788e85f"
+      },
+      "fixed": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "fixed.xml",
+        "sha256": "dfb2720e81c0201470691f62853c0de05e2e45ba303d38844c6bd39b70b658a0"
+      },
+      "verifier_exit": 0
+    },
+    "FRESH": {
+      "demo_id": "20261227T002356826004Z_d8865c13",
+      "pytest": {
+        "passed": 62,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "pytest.xml",
+        "sha256": "95105ac20be92e4baabc6152eee63f955912d036131f4020fcbb9a247227cfbe"
+      },
+      "renderer": {
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "renderer.trx",
+        "sha256": "f9e3f2d74c99ff589428053566582daf70551b3b3cfc0377121b0126d4950ddc"
+      },
+      "regressed": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "errors": 0,
+        "report": "regressed.xml",
+        "sha256": "c5e10c0457ad160f7102c03ec4ac6d9808bea594077fed38bd7fba84f27487b9"
+      },
+      "fixed": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "fixed.xml",
+        "sha256": "0003cdb19f489294dd919acdfef97d721bd8056d72da2098c39ec257c56ea785"
+      },
+      "verifier_exit": 0
+    },
+    "LIN": {
+      "demo_id": "20261227T012236968660Z_cf31d9b8",
+      "pytest": {
+        "passed": 62,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "fee34436f785-pytest.xml",
+        "sha256": "6f8e2bccdc0e45b68715ffaef2570ef02e130610d3911766f314a6d2d35db8a3"
+      },
+      "renderer": {
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "fee34436f785-renderer.trx",
+        "sha256": "b1e296dc28d1fe964aa1977f7032be452477443259cbd2e3d10b7d92fdbacfd2"
+      },
+      "regressed": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "errors": 0,
+        "report": "fee34436f785-regressed.xml",
+        "sha256": "29c480664078795a741deb339d4d3af57602e9adc047eb54c08c2fc145a1a3b3"
+      },
+      "fixed": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "report": "fee34436f785-fixed.xml",
+        "sha256": "5cd7491a4fcd1740acf48db3cc2e982db503dfff6e7af60a590c0a557dcc9bbf"
+      },
+      "verifier_exit": 0
+    }
+  },
+  "windows_repeatability": {
+    "reference": {
+      "decision": "PASS",
+      "exit": 0,
+      "sha256": "7ec2eeba9b22cedf60fccc92ae2a34ba751b2f09880fb099ca37877a99c9b232"
+    },
+    "regressed": {
+      "decision": "BLOCK",
+      "exit": 1,
+      "sha256": "536dd17a3748d53d38c493d1029317e099be90483e3fa2068c43fc4a7bc68545"
+    },
+    "fixed": {
+      "decision": "PASS",
+      "exit": 0,
+      "sha256": "acc09504d804d7b86b57a443d588cd7cfa92feda20e1ea251c4b9dcfa04b60b9"
+    },
+    "invalid": {
+      "decision": "INCONCLUSIVE",
+      "exit": 2,
+      "sha256": "7aa85e2f988578e549b244458d137c7cca78661535305070ab6a69e7069015c8"
+    },
+    "imported": {
+      "decision": "PASS",
+      "exit": 0,
+      "sha256": "5b99e0dedcf2bc99cefa3679584b7ca42842baca601853bf914f898a90744d1a"
+    },
+    "muted": {
+      "decision": "PASS",
+      "exit": 0,
+      "sha256": "643bc72c75d188ec7dc6a71b03ea79fbe874628c75de6263f72bf93f7a705b70"
+    }
+  }
+}
