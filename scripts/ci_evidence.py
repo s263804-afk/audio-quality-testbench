@@ -10,6 +10,10 @@ from pathlib import Path
 def clean_xml(source, target):
     root = ET.parse(source)
     for element in root.iter():
+        tag = element.tag.split("}")[-1].lower()
+        # VSTest embeds username and hostname together in these two fields.
+        if tag == "testrun" and "name" in element.attrib:
+            element.set("name", "offline")
         for key in list(element.attrib):
             if key.lower() in {
                 "hostname",
@@ -18,13 +22,16 @@ def clean_xml(source, target):
                 "codebase",
                 "storage",
                 "deploymentroot",
+                "rundeploymentroot",
                 "file",
                 "path",
             }:
                 element.set(key, "redacted")
             elif key.lower() == "message":
-                element.set(key, "See local diagnostics")
-        tag = element.tag.split("}")[-1].lower()
+                reason = "See local diagnostics"
+                if "PCM frame delta +4320" in element.attrib[key]:
+                    reason = "PCM frame delta +4320"
+                element.set(key, reason)
         if tag in {
             "failure",
             "error",
