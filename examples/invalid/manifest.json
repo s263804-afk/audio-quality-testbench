@@ -1,0 +1,31 @@
+{
+  "run_id": "20261227T000721675984Z_2658ecb6",
+  "started_utc": "2026-12-27T00:07:21.724036+00:00",
+  "source": {
+    "commit": "ec182e7f73aa756b62a1dfe62ccb42f517c34a81",
+    "dirty": true,
+    "snapshot": "d86e70d83d12dbaf1210fec78000ae2e637b247547213bf26670ee686c562f10"
+  },
+  "mode": "simulated",
+  "command": "python scripts/demo.py",
+  "digital_run": "20261227T000717433245Z_84c5f5e2",
+  "build": {
+    "implementation": "fixed",
+    "identity": {
+      "program": "AudioRenderer",
+      "protocol": 1,
+      "runtime": "10.0.15"
+    },
+    "binary_sha256": "ef2dafc7b684400244777a400528c2347d56c06882244e240b5785075f5dbd43",
+    "plan_sha256": "e200eccbd33335fe3ee61fd03c933a9eae7d8d0b608c30bb34ab1598283f206c"
+  },
+  "ended_utc": "2026-12-27T00:07:22.009979+00:00",
+  "duration_s": 0.328,
+  "files": {
+    "events.csv": "032bd3f4b2884085401d5978b3c83037e4fafdb352e925158852fcb873999a56",
+    "profile.snapshot.json": "24497298285375b7487d3127799d3a83ce339661ed252760e495344fac7b1cdc",
+    "reproduce.txt": "0333a31c7b749f1c33f69339be38a57124e4912dbc788b50a8ac28f2da91e7fa",
+    "results.json": "7aa85e2f988578e549b244458d137c7cca78661535305070ab6a69e7069015c8"
+  },
+  "trace_sha256": "925c35e04114e9c39c14f073e3d9f8650f038d21105630f9409df5f98c4daa27"
+}

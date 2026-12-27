@@ -1,0 +1,113 @@
+{
+  "name": "speech_path_v1",
+  "fs": 48000,
+  "frames": 384000,
+  "peak_pcm": 2067,
+  "envelope": "sin² edges",
+  "fade_frames": 240,
+  "segments": [
+    {
+      "start": 0,
+      "end": 19200,
+      "role": "background",
+      "hz": null
+    },
+    {
+      "start": 19200,
+      "end": 28800,
+      "role": "head",
+      "hz": [
+        600,
+        4200
+      ]
+    },
+    {
+      "start": 28800,
+      "end": 38400,
+      "role": "guard",
+      "hz": null
+    },
+    {
+      "start": 38400,
+      "end": 182400,
+      "role": "steady",
+      "hz": 1000
+    },
+    {
+      "start": 182400,
+      "end": 196800,
+      "role": "planned silence",
+      "hz": null
+    },
+    {
+      "start": 196800,
+      "end": 216000,
+      "role": "band",
+      "hz": 500
+    },
+    {
+      "start": 216000,
+      "end": 235200,
+      "role": "band",
+      "hz": 1000
+    },
+    {
+      "start": 235200,
+      "end": 254400,
+      "role": "band",
+      "hz": 2000
+    },
+    {
+      "start": 254400,
+      "end": 273600,
+      "role": "band",
+      "hz": 4000
+    },
+    {
+      "start": 273600,
+      "end": 340800,
+      "role": "sweep",
+      "hz": [
+        300,
+        6000
+      ]
+    },
+    {
+      "start": 340800,
+      "end": 350400,
+      "role": "guard",
+      "hz": null
+    },
+    {
+      "start": 350400,
+      "end": 360000,
+      "role": "tail",
+      "hz": [
+        4200,
+        600
+      ]
+    },
+    {
+      "start": 360000,
+      "end": 384000,
+      "role": "background",
+      "hz": null
+    }
+  ],
+  "windows": {
+    "dropout": [
+      43200,
+      177600
+    ],
+    "tone": [
+      48000,
+      86400
+    ],
+    "background": [
+      2400,
+      16800
+    ],
+    "band_inset": 4800
+  },
+  "sha256": "4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132"
+}

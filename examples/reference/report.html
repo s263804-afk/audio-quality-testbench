@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Audio quality · PASS</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#142942;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1120px;padding:24px;margin:auto}header,section{background:white;padding:22px;margin-bottom:16px;border:1px solid #dce2e7;border-radius:12px}
+header{border-top:6px solid #17705d}
+h1{font-size:34px;margin:6px 0}h2{font-size:20px}small{color:#4b6176}strong{display:block;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;padding:9px;border-bottom:1px solid #dce2e7}
+th{background:#edf3f7}img{width:100%;height:auto}section{overflow:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+</style><main><header><small>AUDIO QUALITY TESTBENCH &nbsp; / &nbsp; Digital path only &nbsp; / &nbsp; reference</small>
+<h1>PASS</h1>Review the tested scope before release.<p></p><div class="grid">
+<div>First event or PCM difference<strong>None established</strong></div>
+<div>Frames vs reference<strong>0</strong></div>
+<div>Marker span change (ms)<strong>0</strong></div>
+<div>Available / missing<strong>23 / 0</strong></div></div>
+<p>Digital · PASS &nbsp; | &nbsp; Acoustic evidence · NOT_RUN &nbsp; | &nbsp; Direct PCM contract</p>
+<small>2026-12-27T00:07:00.798735+00:00 · 20261227T000700798735Z_141a7f06</small></header>
+<section><h2>Timeline and spectrum</h2><img src="figures/overview.png" alt="overview.png"><img src="figures/detail.png" alt="detail.png"><img src="figures/spectrum.png" alt="spectrum.png">
+<pre>[]</pre></section>
+<section><h2>Measurements and limits</h2><table><tr><th>ID</th><th>Metric</th><th>Value</th><th>Unit</th><th>Target</th><th>±</th><th>Status</th><th>Reason</th></tr><tr><td>AQ-01</td><td>reference_frames</td><td>384000</td><td>frames</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-01</td><td>candidate_frames</td><td>384000</td><td>frames</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-01</td><td>delta_frames</td><td>0</td><td>frames</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-01</td><td>prefix</td><td>384000</td><td>frames</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-01</td><td>suffix</td><td>384000</td><td>frames</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-01</td><td>first_difference</td><td>—</td><td>frames</td><td>—</td><td>—</td><td>INFO</td><td>IDENTICAL</td></tr><tr><td>AQ-02</td><td>expected_pcm_match</td><td>1</td><td>boolean</td><td>1</td><td>0</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-06</td><td>head_offset_ms</td><td>0</td><td>ms</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-06</td><td>tail_offset_ms</td><td>0</td><td>ms</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-06</td><td>span_delta_ms</td><td>0</td><td>ms</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-05</td><td>silence_count</td><td>0</td><td>events</td><td>0</td><td>0</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-07</td><td>level_db</td><td>0</td><td>dB</td><td>0</td><td>0.5</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-07</td><td>frequency_hz</td><td>1000</td><td>Hz</td><td>1000</td><td>1</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-07</td><td>500 Hz normalized</td><td>0</td><td>dB</td><td>0</td><td>0.2</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-07</td><td>1000 Hz normalized</td><td>0</td><td>dB</td><td>0</td><td>0.2</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-07</td><td>2000 Hz normalized</td><td>0</td><td>dB</td><td>0</td><td>0.2</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-07</td><td>4000 Hz normalized</td><td>0</td><td>dB</td><td>0</td><td>0.2</td><td>PASS</td><td>IN_LIMIT</td></tr><tr><td>AQ-08</td><td>tone_dbfs</td><td>-27.012</td><td>dBFS</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-08</td><td>noise_dbfs</td><td>—</td><td>dBFS</td><td>—</td><td>—</td><td>INFO</td><td>ZERO_NOISE</td></tr><tr><td>AQ-08</td><td>tone_to_background_db</td><td>—</td><td>dB</td><td>—</td><td>—</td><td>INFO</td><td>ZERO_NOISE</td></tr><tr><td>AQ-08</td><td>snr_db</td><td>—</td><td>dB</td><td>—</td><td>—</td><td>INFO</td><td>ZERO_ERROR</td></tr><tr><td>AQ-08</td><td>thd_pct</td><td>0.0047612</td><td>%</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr><tr><td>AQ-08</td><td>rails</td><td>{&quot;positive_fraction&quot;: 0.0, &quot;positive_longest&quot;: 0, &quot;negative_fraction&quot;: 0.0, &quot;negative_longest&quot;: 0}</td><td>fraction / frames</td><td>—</td><td>—</td><td>INFO</td><td>OBSERVED</td></tr></table>
+<p>Four points relative to 1 kHz (dB) · {&quot;500&quot;: 0.0, &quot;1000&quot;: 0.0, &quot;2000&quot;: 0.0, &quot;4000&quot;: 0.0}</p>
+<p>File offsets use the unwarped sample clock. See docs/measurement-contract.md for formulas and applicability.</p>
+<details><summary>Window, alignment and acquisition evidence</summary><pre>{&quot;reference_frames&quot;: 384000, &quot;candidate_frames&quot;: 384000, &quot;delta_frames&quot;: 0, &quot;prefix&quot;: 384000, &quot;suffix&quot;: 384000, &quot;first_difference&quot;: null, &quot;edit&quot;: &quot;identical&quot;, &quot;possible_edit_starts&quot;: null, &quot;peak_reference&quot;: 2067, &quot;peak_candidate&quot;: 2067, &quot;rails&quot;: {&quot;positive_fraction&quot;: 0.0, &quot;positive_longest&quot;: 0, &quot;negative_fraction&quot;: 0.0, &quot;negative_longest&quot;: 0}, &quot;events&quot;: [], &quot;mode&quot;: &quot;scheduled&quot;, &quot;head&quot;: {&quot;offset&quot;: 0, &quot;reason&quot;: &quot;OK&quot;, &quot;peak&quot;: 0.9999999999999989, &quot;second&quot;: 0.044216605255522734, &quot;position&quot;: 19200, &quot;margin&quot;: 0.9557833947444762}, &quot;head_offset_ms&quot;: 0.0, &quot;tail&quot;: {&quot;offset&quot;: 0, &quot;reason&quot;: &quot;OK&quot;, &quot;peak&quot;: 1.0, &quot;second&quot;: 0.03538713914283537, &quot;position&quot;: 350400, &quot;margin&quot;: 0.9646128608571647}, &quot;tail_offset_ms&quot;: 0.0, &quot;span_delta_ms&quot;: 0.0, &quot;level_db&quot;: 0.0, &quot;tone_dbfs&quot;: -27.012072671500764, &quot;noise_dbfs&quot;: null, &quot;tone_to_background_db&quot;: null, &quot;snr_db&quot;: null, &quot;frequency_hz&quot;: 1000.0000007064203, &quot;thd_pct&quot;: 0.004761162312268356, &quot;bands_db&quot;: {&quot;500&quot;: 0.0, &quot;1000&quot;: 0.0, &quot;2000&quot;: 0.0, &quot;4000&quot;: 0.0}, &quot;raw_bands_db&quot;: {&quot;500&quot;: 0.0, &quot;1000&quot;: 0.0, &quot;2000&quot;: 0.0, &quot;4000&quot;: 0.0}, &quot;snr_state&quot;: &quot;ZERO_ERROR&quot;, &quot;noise_state&quot;: &quot;ZERO_NOISE&quot;, &quot;window_frames&quot;: 38400, &quot;bin_hz&quot;: 1.25}
+{&quot;state&quot;: &quot;NOT_RUN&quot;}</pre></details>
+<pre>[]</pre></section><section><h2>Reproduction</h2><pre>aqt check --build reference --scenario short-read</pre>
+<details><summary>Build, parameters and checksums</summary><pre>{
+  &quot;run_id&quot;: &quot;20261227T000700798735Z_141a7f06&quot;,
+  &quot;started_utc&quot;: &quot;2026-12-27T00:07:00.798735+00:00&quot;,
+  &quot;source&quot;: {
+    &quot;commit&quot;: &quot;ec182e7f73aa756b62a1dfe62ccb42f517c34a81&quot;,
+    &quot;dirty&quot;: true,
+    &quot;snapshot&quot;: &quot;d86e70d83d12dbaf1210fec78000ae2e637b247547213bf26670ee686c562f10&quot;
+  },
+  &quot;platform&quot;: &quot;Windows-11-10.0.26300-SP0&quot;,
+  &quot;command&quot;: &quot;aqt check --build reference --scenario short-read&quot;,
+  &quot;python&quot;: &quot;3.12.7&quot;,
+  &quot;mode&quot;: &quot;check&quot;,
+  &quot;profile_sha256&quot;: &quot;08b7c36dd26017858af90b96b54ea2cf3d07f4569fbafa8b8ccae73fc09b481e&quot;,
+  &quot;limits&quot;: {
+    &quot;profile&quot;: &quot;digital-release&quot;,
+    &quot;version&quot;: &quot;1.0&quot;,
+    &quot;algorithm&quot;: &quot;1.0&quot;,
+    &quot;blocking&quot;: {
+      &quot;pcm&quot;: &quot;exact&quot;,
+      &quot;frequency_hz&quot;: 1.0,
+      &quot;level_db&quot;: 0.5,
+      &quot;band_db&quot;: 0.2,
+      &quot;max_events&quot;: 0
+    },
+    &quot;sync&quot;: {
+      &quot;radius&quot;: 24000,
+      &quot;min_corr&quot;: 0.45,
+      &quot;min_margin&quot;: 0.12,
+      &quot;exclude_frames&quot;: 96
+    },
+    &quot;silence&quot;: {
+      &quot;window_frames&quot;: 48,
+      &quot;drop_db&quot;: 30,
+      &quot;minimum_ms&quot;: 20
+    },
+    &quot;diagnostics&quot;: {
+      &quot;min_peak_share&quot;: 0.1,
+      &quot;harmonics&quot;: 5,
+      &quot;half_width_bins&quot;: 2
+    },
+    &quot;acoustic&quot;: {
+      &quot;status&quot;: &quot;EXPLORATORY&quot;,
+      &quot;minimum_rms_dbfs&quot;: -70,
+      &quot;max_rail_fraction&quot;: 0.01,
+      &quot;padding_frames&quot;: 24000,
+      &quot;minimum_pairs&quot;: 3,
+      &quot;control_range_db&quot;: 2,
+      &quot;control_span_ms&quot;: 3
+    }
+  },
+  &quot;dependencies&quot;: {
+    &quot;numpy&quot;: &quot;2.5.5&quot;,
+    &quot;scipy&quot;: &quot;1.18.1&quot;,
+    &quot;sounddevice&quot;: &quot;0.5.6&quot;,
+    &quot;matplotlib&quot;: &quot;3.11.2&quot;,
+    &quot;jsonschema&quot;: &quot;4.26.0&quot;,
+    &quot;psutil&quot;: &quot;7.2.2&quot;
+  },
+  &quot;read_plan&quot;: {
+    &quot;offset&quot;: 192000,
+    &quot;limit&quot;: 960
+  },
+  &quot;build&quot;: {
+    &quot;implementation&quot;: &quot;reference&quot;,
+    &quot;identity&quot;: {
+      &quot;program&quot;: &quot;AudioRenderer&quot;,
+      &quot;protocol&quot;: 1,
+      &quot;runtime&quot;: &quot;10.0.15&quot;
+    },
+    &quot;binary_sha256&quot;: &quot;ef2dafc7b684400244777a400528c2347d56c06882244e240b5785075f5dbd43&quot;,
+    &quot;plan_sha256&quot;: &quot;e200eccbd33335fe3ee61fd03c933a9eae7d8d0b608c30bb34ab1598283f206c&quot;
+  },
+  &quot;contract&quot;: {
+    &quot;profile&quot;: &quot;08b7c36dd26017858af90b96b54ea2cf3d07f4569fbafa8b8ccae73fc09b481e&quot;,
+    &quot;reference&quot;: &quot;4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132&quot;,
+    &quot;schedule&quot;: &quot;6c16a637baa2ced97953ad928418e6e2da5b402151a0d856b5945d994dd1e407&quot;,
+    &quot;algorithm&quot;: &quot;9426110c6921f248b8a81c14f8a0ec07e879295e0f19140666a21cec4cd5da25&quot;,
+    &quot;transforms&quot;: [
+      1,
+      0,
+      0
+    ]
+  },
+  &quot;measurement_windows&quot;: {
+    &quot;dropout&quot;: [
+      43200,
+      177600
+    ],
+    &quot;tone&quot;: [
+      48000,
+      86400
+    ],
+    &quot;background&quot;: [
+      2400,
+      16800
+    ],
+    &quot;band_inset&quot;: 4800
+  },
+  &quot;ended_utc&quot;: &quot;2026-12-27T00:07:04.829768+00:00&quot;,
+  &quot;duration_s&quot;: 4.031,
+  &quot;files&quot;: {
+    &quot;candidate.plan.json&quot;: &quot;e200eccbd33335fe3ee61fd03c933a9eae7d8d0b608c30bb34ab1598283f206c&quot;,
+    &quot;candidate.reads.jsonl&quot;: &quot;1bab11636c0261b0c848bbe10ff25330cbf21757c8359ba7198ad6d9fee3bcec&quot;,
+    &quot;candidate.wav&quot;: &quot;4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132&quot;,
+    &quot;events.csv&quot;: &quot;032bd3f4b2884085401d5978b3c83037e4fafdb352e925158852fcb873999a56&quot;,
+    &quot;profile.snapshot.json&quot;: &quot;24497298285375b7487d3127799d3a83ce339661ed252760e495344fac7b1cdc&quot;,
+    &quot;reference.wav&quot;: &quot;4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132&quot;,
+    &quot;reproduce.txt&quot;: &quot;2d99a01167f442c37329cc283b464474e82c8a3720cee50e9c9083811cbc954d&quot;,
+    &quot;results.json&quot;: &quot;7ec2eeba9b22cedf60fccc92ae2a34ba751b2f09880fb099ca37877a99c9b232&quot;,
+    &quot;stimulus.json&quot;: &quot;cd8052e742e1865eba91aa1c728ffd106bf1d0017e1cd6f314fbccef29ad56a1&quot;,
+    &quot;figures/detail.png&quot;: &quot;e28d688ab4c8f797d3b69ceb0fbed041a6a9192cac0f682fc3ad3f055489708c&quot;,
+    &quot;figures/overview.png&quot;: &quot;43fe61fef109e6330d5c6d9e199d0cf23eb3ab8069c28ae1646db31f7e87c6dc&quot;,
+    &quot;figures/spectrum.png&quot;: &quot;6ccff301e68b73e59e3be9671f2f16594dbc540da73a93389c87c8b861acc866&quot;
+  },
+  &quot;trace_sha256&quot;: &quot;3f013513dfba493a6eb5bf7611513c24b08eecc9c43a781a7f504cf5592ab010&quot;
+}</pre></details></section></main></html>

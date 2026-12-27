@@ -1,0 +1,2 @@
+start_frame,end_frame,start_s,end_s,duration_ms,kind,confidence,deepest_drop_db,depth_status
+96480,100800,2.01,2.1,90.0,intentional mute,energy threshold,,ZERO_ENERGY

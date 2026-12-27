@@ -1,0 +1,116 @@
+{
+  "run_id": "20261227T000700798735Z_141a7f06",
+  "started_utc": "2026-12-27T00:07:00.798735+00:00",
+  "source": {
+    "commit": "ec182e7f73aa756b62a1dfe62ccb42f517c34a81",
+    "dirty": true,
+    "snapshot": "d86e70d83d12dbaf1210fec78000ae2e637b247547213bf26670ee686c562f10"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "command": "aqt check --build reference --scenario short-read",
+  "python": "3.12.7",
+  "mode": "check",
+  "profile_sha256": "08b7c36dd26017858af90b96b54ea2cf3d07f4569fbafa8b8ccae73fc09b481e",
+  "limits": {
+    "profile": "digital-release",
+    "version": "1.0",
+    "algorithm": "1.0",
+    "blocking": {
+      "pcm": "exact",
+      "frequency_hz": 1.0,
+      "level_db": 0.5,
+      "band_db": 0.2,
+      "max_events": 0
+    },
+    "sync": {
+      "radius": 24000,
+      "min_corr": 0.45,
+      "min_margin": 0.12,
+      "exclude_frames": 96
+    },
+    "silence": {
+      "window_frames": 48,
+      "drop_db": 30,
+      "minimum_ms": 20
+    },
+    "diagnostics": {
+      "min_peak_share": 0.1,
+      "harmonics": 5,
+      "half_width_bins": 2
+    },
+    "acoustic": {
+      "status": "EXPLORATORY",
+      "minimum_rms_dbfs": -70,
+      "max_rail_fraction": 0.01,
+      "padding_frames": 24000,
+      "minimum_pairs": 3,
+      "control_range_db": 2,
+      "control_span_ms": 3
+    }
+  },
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sounddevice": "0.5.6",
+    "matplotlib": "3.11.2",
+    "jsonschema": "4.26.0",
+    "psutil": "7.2.2"
+  },
+  "read_plan": {
+    "offset": 192000,
+    "limit": 960
+  },
+  "build": {
+    "implementation": "reference",
+    "identity": {
+      "program": "AudioRenderer",
+      "protocol": 1,
+      "runtime": "10.0.15"
+    },
+    "binary_sha256": "ef2dafc7b684400244777a400528c2347d56c06882244e240b5785075f5dbd43",
+    "plan_sha256": "e200eccbd33335fe3ee61fd03c933a9eae7d8d0b608c30bb34ab1598283f206c"
+  },
+  "contract": {
+    "profile": "08b7c36dd26017858af90b96b54ea2cf3d07f4569fbafa8b8ccae73fc09b481e",
+    "reference": "4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132",
+    "schedule": "6c16a637baa2ced97953ad928418e6e2da5b402151a0d856b5945d994dd1e407",
+    "algorithm": "9426110c6921f248b8a81c14f8a0ec07e879295e0f19140666a21cec4cd5da25",
+    "transforms": [
+      1,
+      0,
+      0
+    ]
+  },
+  "measurement_windows": {
+    "dropout": [
+      43200,
+      177600
+    ],
+    "tone": [
+      48000,
+      86400
+    ],
+    "background": [
+      2400,
+      16800
+    ],
+    "band_inset": 4800
+  },
+  "ended_utc": "2026-12-27T00:07:04.829768+00:00",
+  "duration_s": 4.031,
+  "files": {
+    "candidate.plan.json": "e200eccbd33335fe3ee61fd03c933a9eae7d8d0b608c30bb34ab1598283f206c",
+    "candidate.reads.jsonl": "1bab11636c0261b0c848bbe10ff25330cbf21757c8359ba7198ad6d9fee3bcec",
+    "candidate.wav": "4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132",
+    "events.csv": "032bd3f4b2884085401d5978b3c83037e4fafdb352e925158852fcb873999a56",
+    "profile.snapshot.json": "24497298285375b7487d3127799d3a83ce339661ed252760e495344fac7b1cdc",
+    "reference.wav": "4a762d210a7f1d7ce39bd5c174a31d10d3bd874e25a2380bb1860733007a6132",
+    "reproduce.txt": "2d99a01167f442c37329cc283b464474e82c8a3720cee50e9c9083811cbc954d",
+    "results.json": "7ec2eeba9b22cedf60fccc92ae2a34ba751b2f09880fb099ca37877a99c9b232",
+    "stimulus.json": "cd8052e742e1865eba91aa1c728ffd106bf1d0017e1cd6f314fbccef29ad56a1",
+    "figures/detail.png": "e28d688ab4c8f797d3b69ceb0fbed041a6a9192cac0f682fc3ad3f055489708c",
+    "figures/overview.png": "43fe61fef109e6330d5c6d9e199d0cf23eb3ab8069c28ae1646db31f7e87c6dc",
+    "figures/spectrum.png": "6ccff301e68b73e59e3be9671f2f16594dbc540da73a93389c87c8b861acc866"
+  },
+  "trace_sha256": "3f013513dfba493a6eb5bf7611513c24b08eecc9c43a781a7f504cf5592ab010"
+}

@@ -1,0 +1,37 @@
+{
+  "profile": "digital-release",
+  "version": "1.0",
+  "algorithm": "1.0",
+  "blocking": {
+    "pcm": "exact",
+    "frequency_hz": 1.0,
+    "level_db": 0.5,
+    "band_db": 0.2,
+    "max_events": 0
+  },
+  "sync": {
+    "radius": 24000,
+    "min_corr": 0.45,
+    "min_margin": 0.12,
+    "exclude_frames": 96
+  },
+  "silence": {
+    "window_frames": 48,
+    "drop_db": 30,
+    "minimum_ms": 20
+  },
+  "diagnostics": {
+    "min_peak_share": 0.1,
+    "harmonics": 5,
+    "half_width_bins": 2
+  },
+  "acoustic": {
+    "status": "EXPLORATORY",
+    "minimum_rms_dbfs": -70,
+    "max_rail_fraction": 0.01,
+    "padding_frames": 24000,
+    "minimum_pairs": 3,
+    "control_range_db": 2,
+    "control_span_ms": 3
+  }
+}

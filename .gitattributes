@@ -4,3 +4,6 @@
 *.json text eol=lf
 *.cs text eol=lf
 *.png binary
+# Reviewed excerpts carry exact hashes from their source runs.
+examples/** -text
+examples/README.md text eol=lf
