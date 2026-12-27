@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "type":"object","required":["schema_version","scope","build_id","decision","exit_code","items","measurements","errors","acoustic"],
+ "properties":{
+  "schema_version":{"const":"1.0"},
+  "scope":{"enum":["digital-release","desktop-acoustic","combined","file-exploration"]},
+  "decision":{"enum":["PASS","BLOCK","INCONCLUSIVE"]},
+  "build_id":{"type":"string"},
+  "acoustic":{"type":"object","required":["state"]},
+  "exit_code":{"enum":[0,1,2,3,130]},
+  "measurements":{"type":"object"},
+  "errors":{"type":"array","items":{"type":"string"}},
+  "items":{"type":"array","minItems":1,"items":{
+   "type":"object","required":["test_id","build_id","metric","value","unit","expected","tolerance","status","reason_code","evidence","blocking"],
+   "properties":{"test_id":{"pattern":"^AQ-[0-9]{2}$"},"build_id":{"type":"string"},"metric":{"type":"string"},"unit":{"type":"string"},"blocking":{"type":"boolean"},
+    "status":{"enum":["PASS","FAIL","INVALID","ERROR","NOT_RUN","INFO"]},"reason_code":{"type":"string","minLength":1},"evidence":{"type":"string"}}
+  }}
+ }
+}
