@@ -21,6 +21,10 @@ Each row repeats the same tests. The deliberate red and green children below are
 
 [Machine-readable counts](evidence/test-summary.json) were extracted from JUnit and TRX. The full raw Windows files are local only. CI-filtered copies retain counts and test outcomes. The [Windows and Ubuntu workflow](../.github/workflows/offline.yml) first ran on [the initial public revision](https://github.com/s263804-afk/audio-quality-testbench/actions/runs/52112051197). WSL was not used.
 
+### Hosted verification
+
+The first two hosted Ubuntu runs exposed a race in the process-cleanup test. The OS reaped a terminated child between the PID check and status lookup. The test now treats a missing process as stopped, waits at most two seconds for termination and reports the last state if the child survives. An additional regression test covers both disappearance during lookup and a still-running child. The local table above retains its original counts. See [the workflow history](https://github.com/s263804-afk/audio-quality-testbench/actions/workflows/offline.yml) for the updated suite and artifacts.
+
 ## Reproduced decisions
 
 The measured [sample set](../examples/README.md) comes from `runs/20261227T000737751178Z_022f0e67/demo.json`. Its manifest records a dirty tree while the documentation and packaging files were in progress. The clean `ec182e7` clone recorded the same renderer/measurement source digest `d86e70d83d12dbaf1210fec78000ae2e637b247547213bf26670ee686c562f10` and six identical result-file hashes. The local comparison is `artifacts/clean-windows/comparison.json`. No approval was created by the demonstration.

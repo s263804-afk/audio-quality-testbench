@@ -5,6 +5,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import time
 
 import numpy as np
 import psutil
@@ -113,6 +114,21 @@ def test_extra_chunk_and_malformed(tmp_path):
         assert src.read_bytes() == raw
 
 
+def assert_stopped(pid, timeout=2.0):
+    """Allow the OS to finish reaping a terminated child within a bounded interval."""
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            status = psutil.Process(pid).status()
+        except psutil.NoSuchProcess:
+            return
+        if status == psutil.STATUS_ZOMBIE:
+            return
+        if time.monotonic() >= deadline:
+            raise AssertionError(f"Child {pid} still present after cleanup, last state {status}")
+        time.sleep(0.02)
+
+
 def test_child_nonzero_timeout_and_retry(tmp_path):
     with pytest.raises(RuntimeError, match="exit 9"):
         run_child([sys.executable, "-c", "raise SystemExit(9)"])
@@ -120,11 +136,24 @@ def test_child_nonzero_timeout_and_retry(tmp_path):
     code = "import subprocess,sys,time,pathlib; child=subprocess.Popen([sys.executable,'-c','import time;time.sleep(60)']); pathlib.Path(sys.argv[1]).write_text(str(child.pid)); time.sleep(60)"
     with pytest.raises(subprocess.TimeoutExpired):
         run_child([sys.executable, "-c", code, str(pid)], timeout=2)
-    assert (
-        not psutil.pid_exists(int(pid.read_text()))
-        or psutil.Process(int(pid.read_text())).status() == psutil.STATUS_ZOMBIE
-    )
+    assert_stopped(int(pid.read_text()))
     assert run_child([sys.executable, "-c", "print(42)"]) == "42"
+
+
+def test_cleanup_check_handles_reaped_and_running_processes(monkeypatch):
+    class ObservedProcess:
+        def __init__(self, pid):
+            self.pid = pid
+
+        def status(self):
+            if self.pid == 123:
+                raise psutil.NoSuchProcess(self.pid)
+            return psutil.STATUS_RUNNING
+
+    monkeypatch.setattr(psutil, "Process", ObservedProcess)
+    assert_stopped(123, timeout=0)
+    with pytest.raises(AssertionError, match="124.*running"):
+        assert_stopped(124, timeout=0)
 
 
 def test_process_cancellation(monkeypatch):
@@ -140,7 +169,7 @@ def test_process_cancellation(monkeypatch):
     monkeypatch.setattr(subprocess.Popen, "communicate", interrupt)
     with pytest.raises(KeyboardInterrupt):
         run_child([sys.executable, "-c", "import time; time.sleep(60)"])
-    assert not psutil.pid_exists(pids[0])
+    assert_stopped(pids[0])
 
 
 def test_missing_output(monkeypatch, tmp_path):
