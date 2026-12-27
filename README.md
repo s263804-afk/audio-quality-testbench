@@ -5,7 +5,7 @@ This independent lab checks a C# PCM renderer through a separate Python process.
 **Start on Windows** — run `.\scripts\setup.ps1` once, then `.\scripts\demo.ps1`.<br>
 [Open the measured regression report](examples/regressed/report.html) or read [AQ-001](docs/incidents/AQ-001.md).<br>
 The controlled fault inserted 4,320 frames. The repair preserved all 384,000 input samples.<br>
-[Local validation](docs/validation.md) covers Windows 11 and an isolated Ubuntu 24.04.5 VM. Physical audio and hosted CI remain untested.
+[Local validation](docs/validation.md) covers Windows 11 and an isolated Ubuntu 24.04.5 VM. See [Windows and Ubuntu CI runs](https://github.com/s263804-afk/audio-quality-testbench/actions/workflows/offline.yml). Physical audio remains untested.
 
 ![Measured 1 ms RMS near the gap and the final marker in three runs](examples/comparison.png)
 

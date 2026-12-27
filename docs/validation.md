@@ -1,6 +1,6 @@
 # Offline validation record
 
-**Decision · PASS for the reference and fixed digital PCM contracts.** The deliberately faulty implementation is blocked. Physical audio is NOT_RUN. The hosted workflow has not run. These are local results for an independent engineering lab.
+**Decision · PASS for the reference and fixed digital PCM contracts.** The deliberately faulty implementation is blocked. Physical audio is NOT_RUN. The counts below describe local runs. Hosted results are recorded separately in [GitHub Actions](https://github.com/s263804-afk/audio-quality-testbench/actions/workflows/offline.yml).
 
 ## Test environments
 
@@ -19,7 +19,7 @@ Each row repeats the same tests. The deliberate red and green children below are
 - **Ubuntu.** Booted a temporary [Ubuntu Noble cloud image](https://cloud-images.ubuntu.com/noble/current/) with networking and sound disabled. Staged the source archive, matching Python wheels, pip, SDK and NuGet packages on read-only installation media. Used Python 3.12 with a prebootstrapped venv, local-only package feeds, `bash scripts/setup.sh`, `bash scripts/verify.sh` and `.venv/bin/python scripts/ci_evidence.py`. The first provisioning attempt used .NET invariant globalization and failed at build with NETSDK1188 on localized TestHost resources. Restoring ICU-backed globalization allowed the locked build and tests to complete. The final archived source was `f9d98bd`. Filtered XML, TRX, the demo index and the verification log excerpt are in `artifacts/ubuntu-final/`. Demo ID `20261227T012236968660Z_cf31d9b8`.
 - **Revision history.** The original run at `ec182e7` passed 61 Python and 6 xUnit tests on both operating systems. A subsequent privacy review found identifying information in TRX run names and deployment directories. A new test failed on that metadata, then passed with the filter at `f9d98bd`. The delivery clone at `877af54` adds the documentation, example builder and excerpts. The renderer and measurement sources are unchanged across these revisions.
 
-[Machine-readable counts](evidence/test-summary.json) were extracted from JUnit and TRX. The full raw Windows files are local only. CI-filtered copies retain counts and test outcomes. The hosted [Windows and Ubuntu workflow](../.github/workflows/offline.yml) is configured but unexecuted. WSL was not used.
+[Machine-readable counts](evidence/test-summary.json) were extracted from JUnit and TRX. The full raw Windows files are local only. CI-filtered copies retain counts and test outcomes. The [Windows and Ubuntu workflow](../.github/workflows/offline.yml) first ran on [the initial public revision](https://github.com/s263804-afk/audio-quality-testbench/actions/runs/52112051197). WSL was not used.
 
 ## Reproduced decisions
 
